@@ -4,6 +4,8 @@
 一个用于给 AI 编程工具使用的本地知识图谱工具，建立内联向量，告诉 AI 当前代码仓库下的符号关系、调用图、代码结构、路由关系等等。
 当 Agent 面对大型项目的时候，能够快速检索，通常情况下无需逐个文件进行查询；节省 token 和 context， 用更少的钱和时间玩得更久更深入。
 
+项目地址：https://github.com/colbymchenry/codegraph
+
 ## 2. 安装流程
 
 - 安装 Node.js ，相关链接：https://nodejs.org/en/download。这里一般在安装 CLI 的 agent 工具的时候已经完成安装。
